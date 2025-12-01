@@ -14,9 +14,8 @@ def download_models():
 
 @download_models.command(name="TRAINED")
 def download_models_TRAINED():
-    raise NotImplementedError
-    from .DOWNLOAD_MODELS import do_DOWNLOAD_MODELS_FINETUNED
-    do_DOWNLOAD_MODELS_FINETUNED()
+    from .DOWNLOAD_MODELS import do_DOWNLOAD_MODELS_TRAINED
+    do_DOWNLOAD_MODELS_TRAINED()
 
 @cli.command()
 def split():
